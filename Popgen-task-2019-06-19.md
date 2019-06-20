@@ -47,7 +47,11 @@ Also what is the parameter file i need for for PCA?
 
 Finally, i tried to run admixture script and i submitted 120 sbatch scripts??
 
-
+-----
+AFTER MEETING WITH MAX:
+I do not need to merge my dataset with comparative data set. 
+The output from PCA will be .fts file, evac and eval. The .fts can be used to do tree in MEGA program, but other program opnmly requires plink file. 
+To run PCA i need the PArameterfile which maxc shouldve uploaded to uppmax.
 
 
 
