@@ -66,3 +66,17 @@ To run PCA i need the PArameterfile which maxc shouldve uploaded to uppmax.
  
 
 4)Construct a phylogenetic tree on the new plink file
+
+
+
+
+
+2019-07-01
+
+At this point:
+
+Im currently running phasing job. 450 sbatches. Expected to be done before wednesday.
+I'm trying to create a Phylogenetic tree using Treemax (or whatever the name is, on rackham)
+Also trying to do a neighbor joining tree in MEGA. Currently trying to make the file so its readable by the program.
+Trying to run CLUMP on my data from admixture!
+I will also try and get PONG to work so i can visualize the results from this.
